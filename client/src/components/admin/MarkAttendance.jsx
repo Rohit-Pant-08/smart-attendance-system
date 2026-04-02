@@ -20,7 +20,7 @@ const MarkAttendance = () => {
         ]);
         setSubjects(subRes.data);
         setStudents(stuRes.data.students);
-        setRecords(stuRes.data.students.map((s) => ({ studentId: s._id, name: s.name, rollNumber: s.rollNumber, status: 'present' })));
+        setRecords(stuRes.data.students.map((s) => ({ studentId: s._id, name: s.name, rollNumber: s.rollNumber, status: 'absent' })));
       } catch (err) {
         toast.error('Failed to load data');
       }
